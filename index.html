@@ -18,7 +18,7 @@
     @media(pointer:coarse) and (orientation:portrait){main{width:100vw;height:100dvh}}
   </style>
 </head>
-<body data-version="1f38bae">
+<body data-version="loc1222">
   <main>
     <canvas id="game" tabindex="0" aria-label="ZTD 迷宫逃生"></canvas>
     <section id="status" role="status" aria-live="polite">
@@ -28,28 +28,59 @@
     </section>
   </main>
   <script>
-    const files = {"data":"Release-1f38bae.data.unityweb","framework":"Release-1f38bae.framework.js.unityweb","wasm":"Release-1f38bae.wasm.unityweb","loader":"Release-1f38bae.loader.js"};
+    const version = document.body.dataset.version;
+    const bundle = 'Release-' + version;
     const canvas = document.querySelector('#game');
     const status = document.querySelector('#status');
     const progress = document.querySelector('#progress');
+    const rawDpr = new URLSearchParams(location.search).get('dpr');
+    const override = rawDpr === null ? NaN : Number(rawDpr);
+    let ratioCap = 1.5;
+    let pixelBudget = 1500000;
+
+    function updateCanvasResolution() {
+      const css = canvas.getBoundingClientRect();
+      if (css.width < 1 || css.height < 1) return;
+      const desired = Number.isFinite(override) && override >= 0.75 && override <= 2 ? override : ratioCap;
+      const fit = Math.sqrt(pixelBudget / (css.width * css.height));
+      const ratio = Math.min(window.devicePixelRatio || 1, desired, fit);
+      const width = Math.max(1, Math.floor(css.width * ratio));
+      const height = Math.max(1, Math.floor(css.height * ratio));
+      if (canvas.width !== width) canvas.width = width;
+      if (canvas.height !== height) canvas.height = height;
+      canvas.dataset.renderRatio = ratio.toFixed(2);
+    }
+
+    canvas.addEventListener('ztd-web-display', event => {
+      const { ratioCap: cap, pixelBudget: budget } = event.detail || {};
+      if (Number.isFinite(cap) && cap >= 0.75 && cap <= 2) ratioCap = cap;
+      if (Number.isFinite(budget) && budget >= 300000 && budget <= 2400000) pixelBudget = budget;
+      updateCanvasResolution();
+    });
+    if ('ResizeObserver' in window) new ResizeObserver(updateCanvasResolution).observe(canvas);
+    window.addEventListener('resize', updateCanvasResolution);
+    updateCanvasResolution();
+
     const config = {
-      dataUrl: './' + files.data,
-      frameworkUrl: './' + files.framework,
-      codeUrl: './' + files.wasm,
+      dataUrl: './' + bundle + '.data.unityweb',
+      frameworkUrl: './' + bundle + '.framework.js.unityweb',
+      codeUrl: './' + bundle + '.wasm.unityweb',
       companyName: 'ZTD',
       productName: 'ZTD Maze Escape',
-      productVersion: 'Web preview',
-      matchWebGLToCanvasSize: true,
-      devicePixelRatio: Math.min(window.devicePixelRatio || 1, 1.5),
+      productVersion: version,
+      streamingAssetsUrl: './StreamingAssets-loc1222',
+      matchWebGLToCanvasSize: false,
       showBanner: (message, type) => { if (type === 'error') console.error(message); }
     };
+
     function fail(error) {
       console.error(error);
       progress.textContent = '加载失败，请刷新，或用最新版 Safari / Chrome 打开。';
       document.body.dataset.runState = 'failed';
     }
+
     const loader = document.createElement('script');
-    loader.src = './' + files.loader;
+    loader.src = './' + bundle + '.loader.js';
     loader.onerror = () => fail('Unity loader unavailable');
     loader.onload = () => {
       if (typeof createUnityInstance !== 'function') { fail('Unity startup function unavailable'); return; }
