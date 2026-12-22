@@ -1,21 +1,21 @@
 {
-  "source_commit": "c6226e6",
+  "source_commit": "d1f5f69",
   "build_files": {
     "site.loader.js": {
       "bytes": 49057,
-      "sha256": "daa50e81058f9b80713da6db216993bad69bd4fe9421a1d4566ede7521a085cb"
+      "sha256": "84abb192d045925af2a4e09dc981601ce34318315f617039e16a5a6b567f6ccc"
     },
     "site.framework.js.unityweb": {
       "bytes": 69959,
-      "sha256": "bccb072f660a18caffe728c687e797d3173a3b020bdc39027dddab5ed99637b5"
+      "sha256": "3891965119edc630a11e344ab85b09d92f42dcbd5d764c653e1a983223c15987"
     },
     "site.wasm.unityweb": {
-      "bytes": 10319407,
-      "sha256": "cdd4930bf4bd5dff5020f4e0b2fb1e8cb8a120961ed8570d52ed56a3db8b4d89"
+      "bytes": 10313147,
+      "sha256": "4541630b22e0594ade9d06c1a55dc0e72a01d1f8c199059197e4858325d6c501"
     },
     "site.data.unityweb": {
-      "bytes": 3239267,
-      "sha256": "2fcf42dd5cc25cb92aa30a3ce62d57d004eaef40a6612d0c4ce02a4a0e088256"
+      "bytes": 3242704,
+      "sha256": "191ff690be39ce0c5bbf552b692096927b7d4f45561076792cc5594d25fb8d29"
     }
   }
 }
