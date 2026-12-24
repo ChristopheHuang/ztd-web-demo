@@ -1,21 +1,21 @@
 {
-  "source_commit": "e7f3b20235a237334c6a2876a1377880aec77d84",
+  "source_commit": "ce2ce87e885e12a627c6abda1294c7032dfa940a",
   "build_files": {
-    "site-hud-unlocks-quality-preview.data.unityweb": {
-      "bytes": 23999937,
-      "sha256": "cf3c44aa7df6122c93c2eb3b79c49f96daf4a206272acab48735eea71d425c66"
-    },
-    "site-hud-unlocks-quality-preview.wasm.unityweb": {
-      "bytes": 10759995,
-      "sha256": "4cb8095b3f4fae97aa29906f0e8b00f2e517625cde5b27e9ef18dadc10f1095b"
-    },
-    "site-hud-unlocks-quality-preview.framework.js.unityweb": {
-      "bytes": 76907,
-      "sha256": "9db971ad50c74238d7bece4dc1273f982b51916f052c71cc887002cd8773ce6e"
-    },
-    "site-hud-unlocks-quality-preview.loader.js": {
+    "site-furniture-motion-preview.loader.js": {
       "bytes": 49057,
-      "sha256": "83be5d94d9ae8ebd862830f985905d96dc12bdaedeea0efe645060b42b79b54e"
+      "sha256": "aecf0abc99d17be15ab4e46d1b767e92b08ad4c0e9530ca6dd15688980618169"
+    },
+    "site-furniture-motion-preview.framework.js.unityweb": {
+      "bytes": 76907,
+      "sha256": "c67d65dabc16f262e3986936c958fd4d3d19ee2776ee268da187cf90b4754f11"
+    },
+    "site-furniture-motion-preview.data.unityweb": {
+      "bytes": 25776784,
+      "sha256": "4063aaa6f1c4167bf11ccf9f870632611886cb2f3ced40274ad12393f167af22"
+    },
+    "site-furniture-motion-preview.wasm.unityweb": {
+      "bytes": 10785894,
+      "sha256": "f4832b1d74b94f9d31b79f7589ef50494424a8ee10ccdc6234ba2b8b4b240fbd"
     }
   }
 }
