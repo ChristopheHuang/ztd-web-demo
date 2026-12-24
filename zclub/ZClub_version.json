@@ -1,21 +1,21 @@
 {
-  "source_commit": "21339497202513ce32045df30b3a84090d75c15d",
+  "source_commit": "595c8203044a1f5f2c13e14bf9ffbfaf20c044e2",
   "build_files": {
-    "site-needs-centered-preview.wasm.unityweb": {
-      "bytes": 10727240,
-      "sha256": "95468cd59f07f04c8fe103b86ca97566f496b2e79be1badd73dedd571d74b6ea"
-    },
-    "site-needs-centered-preview.data.unityweb": {
-      "bytes": 23041198,
-      "sha256": "3b4dea525a48ef34d45b194672e711b9ffbd0ecf4e3b5d7ef8c44582270bf935"
-    },
-    "site-needs-centered-preview.framework.js.unityweb": {
+    "site-hud-coin-real-preview.framework.js.unityweb": {
       "bytes": 76907,
-      "sha256": "2641e42e432d0861c03768e41014d4f207660fdaf8f42faa750690fd1b1c0beb"
+      "sha256": "96033f2eb312c72e929ba55d3e977bcabb1a9fee5030f0c4808316a1f49f299d"
     },
-    "site-needs-centered-preview.loader.js": {
+    "site-hud-coin-real-preview.loader.js": {
       "bytes": 49057,
-      "sha256": "cb2b6ffe6f195e44c91f8768eb293d70507991208440a7bed52ccf4c01b6af88"
+      "sha256": "cdd0582f724763f8a88c08766083e16ea2489aa9e5671d6c4cac435335b20bf2"
+    },
+    "site-hud-coin-real-preview.data.unityweb": {
+      "bytes": 23991643,
+      "sha256": "8961cb4383c5477efe07a10d26c4edd1419fbfebd9f565c2736f3b66ee5cb576"
+    },
+    "site-hud-coin-real-preview.wasm.unityweb": {
+      "bytes": 10737253,
+      "sha256": "e3d63d49c7ce141b2f92d3fc03c052538d62f1bb57626bc21cfd822ff2364f1e"
     }
   }
 }
