@@ -15,7 +15,7 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-acti
 #loading{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:12px;background:linear-gradient(150deg,#65556d,#423740);color:#fff4e8;text-align:center;padding:24px}
 #loading h1{margin:0;font-size:30px;letter-spacing:1px}#bar{height:9px;width:210px;max-width:90%;border-radius:8px;background:#776477;overflow:hidden}#progress{height:100%;width:0%;background:#c9dc87;transition:width .15s ease-out}#status{font-size:13px;font-weight:600;max-width:260px}#version{font-size:11px;opacity:.65}button{background:#e8c66a;border:0;border-radius:10px;padding:10px 20px;color:#332b18;font-weight:600;cursor:pointer}
 </style></head>
-<body><main id="stage"><canvas id="unity-canvas" width="720" height="1280" tabindex="0" aria-label="Z Club 电竞俱乐部"></canvas><div id="loading"><h1>Z Club</h1><div>电竞俱乐部 · 网页试玩</div><div id="bar"><div id="progress"></div></div><div id="status">正在加载俱乐部…</div><div id="version">WebGL · 0f55384</div></div></main>
+<body><main id="stage"><canvas id="unity-canvas" width="720" height="1280" tabindex="0" aria-label="Z Club 电竞俱乐部"></canvas><div id="loading"><h1>Z Club</h1><div>电竞俱乐部 · 网页试玩</div><div id="bar"><div id="progress"></div></div><div id="status">正在加载俱乐部…</div><div id="version">WebGL · dad5b69</div></div></main>
 <script>
 // Screen dimensions are CSS points. Reserve an explicit band only on tall
 // iPhones whose viewport is close to the physical screen (standalone/WebView).
@@ -31,10 +31,10 @@ updateSafeArea();window.addEventListener('resize',updateSafeArea);
 const canvas=document.getElementById('unity-canvas'),loading=document.getElementById('loading'),statusText=document.getElementById('status'),progress=document.getElementById('progress');
 function fail(message){loading.style.display='grid';statusText.textContent='加载失败：'+message;if(document.getElementById('retry'))return;const b=document.createElement('button');b.id='retry';b.textContent='重新加载';b.onclick=()=>location.reload();loading.appendChild(b)}
 canvas.addEventListener('contextmenu',e=>e.preventDefault());
-const script=document.createElement('script');script.src='Build-0f55384/site-0f55384.loader.js';script.onerror=()=>fail('无法读取游戏文件');script.onload=()=>{
+const script=document.createElement('script');script.src='Build-dad5b69/site-story-manager.loader.js';script.onerror=()=>fail('无法读取游戏文件');script.onload=()=>{
 const mobile=matchMedia('(pointer:coarse)').matches,performanceMode=new URLSearchParams(location.search).get('quality')==='performance';
 const bounds=canvas.getBoundingClientRect(),pixelBudget=mobile?2600000:3000000;
 const ratioCap=performanceMode?1.5:mobile?2.5:2;
 const ratio=Math.min(window.devicePixelRatio||1,ratioCap,Math.sqrt(pixelBudget/Math.max(1,bounds.width*bounds.height)));
-createUnityInstance(canvas,{dataUrl:'Build-0f55384/site-0f55384.data.unityweb',frameworkUrl:'Build-0f55384/site-0f55384.framework.js.unityweb',codeUrl:'Build-0f55384/site-0f55384.wasm.unityweb',streamingAssetsUrl:'StreamingAssets-0f55384',companyName:'ChristopheHuang',productName:'Z Club',productVersion:'0f55384',devicePixelRatio:ratio},p=>{progress.style.width=Math.round(p*100)+'%';statusText.textContent='正在加载俱乐部… '+Math.round(p*100)+'%'}).then(instance=>{window.zclubUnityInstance=instance;loading.style.display='none'}).catch(error=>fail(String(error)))};document.body.appendChild(script);
+createUnityInstance(canvas,{dataUrl:'Build-dad5b69/site-story-manager.data.unityweb',frameworkUrl:'Build-dad5b69/site-story-manager.framework.js.unityweb',codeUrl:'Build-dad5b69/site-story-manager.wasm.unityweb',streamingAssetsUrl:'StreamingAssets-dad5b69',companyName:'ChristopheHuang',productName:'Z Club',productVersion:'dad5b69',devicePixelRatio:ratio},p=>{progress.style.width=Math.round(p*100)+'%';statusText.textContent='正在加载俱乐部… '+Math.round(p*100)+'%'}).then(instance=>{window.zclubUnityInstance=instance;loading.style.display='none'}).catch(error=>fail(String(error)))};document.body.appendChild(script);
 </script></body></html>
