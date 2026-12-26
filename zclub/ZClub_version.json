@@ -1,21 +1,21 @@
 {
-  "source_commit": "dad5b69",
+  "source_commit": "ca64b69",
   "build_files": {
-    "site-story-manager.data.unityweb": {
-      "bytes": 28628473,
-      "sha256": "4372794eaa59c25bcf831c949d57dd6b0ec15bd3590bdbcc3d4f58799396fa19"
-    },
-    "site-story-manager.wasm.unityweb": {
-      "bytes": 10888251,
-      "sha256": "708c43b5fceab55bca129050308a92d4ee5c819d1da0625a517db4385422eb98"
-    },
-    "site-story-manager.framework.js.unityweb": {
+    "site-spotlight3.framework.js.unityweb": {
       "bytes": 76907,
-      "sha256": "54430ac1bc8733ff44b3985c04d71aa55d498b350c07c8733f94802de9a64725"
+      "sha256": "8e0ec10c45dfd44b9d3210b8f364f09c3742a7f205a42b1c873d2d81a6ac4132"
     },
-    "site-story-manager.loader.js": {
+    "site-spotlight3.wasm.unityweb": {
+      "bytes": 10890248,
+      "sha256": "f3302a473cd942bb1fe12d63f0fc3571dbdac6e1f6036659e9aba1bba50ae592"
+    },
+    "site-spotlight3.data.unityweb": {
+      "bytes": 28633590,
+      "sha256": "38aa996961b6bc9c5bb20967cbce67e08d90533a44f2a8734808d7fe00697233"
+    },
+    "site-spotlight3.loader.js": {
       "bytes": 49057,
-      "sha256": "4536a8ca737222748af87d1cc9050d5389700887b4691558ddddd26f90757b26"
+      "sha256": "2f625c42ca18bf78cecf5c1d7915f184c7d6287434cec82c411ffda9f5aeddf2"
     }
   }
 }
